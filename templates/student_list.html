@@ -1,0 +1,27 @@
+{% extends 'basic.html' %}
+
+{% block content %}
+
+<h2>Student List</h2>
+
+<a href="/students/add/" class="btn btn-primary mb-3">Add Student</a>
+
+    <table class="table table-bordered">
+        <tr>
+            <th>Name</th>
+            <th>E-mail</th>
+            <th>Course Name</th>
+            <th>Marks</th>
+        </tr>
+
+        {% for stu in students %}
+        <tr>
+            <td>{{ stu.name }}</td>
+            <td>{{ stu.email }}</td>
+            <td>{{ stu.course_name }}</td>
+            <td>{{ stu.marks }}</td>    
+        </tr>
+        {% endfor %}
+    </table>
+
+{% endblock %}
